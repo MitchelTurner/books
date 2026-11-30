@@ -34,4 +34,4 @@ npm install
 npm run dev
 ```
 
-`npm test` checks the craft notes, fieldwork ranking, publisher matching, and the rate card. `npm run build` builds the app and applies database migrations when `DATABASE_URL` is set.
+`npm test` checks the craft notes, fieldwork ranking, publisher matching, and the rate card. `npm run build` only builds the app. Database migrations run as the Railway pre-deploy command (`npm run migrate`), because `postgres.railway.internal` is not reachable while the image is building.

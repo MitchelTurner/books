@@ -3,8 +3,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/migrate.mjs",
+    "build": "next build",
     "start": "next start",
+    "migrate": "node scripts/migrate.mjs",
     "typecheck": "tsc --noEmit",
     "test": "tsx src/lib/selfcheck.ts"
   },
