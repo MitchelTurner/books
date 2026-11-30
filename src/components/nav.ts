@@ -15,14 +15,6 @@ export function viewFromHash(hash: string): View {
   return VIEWS.some((view) => view.id === id) ? (id as View) : "desk";
 }
 
-const SPINES = ["#3e4a3a", "#6b3a32", "#3d465c", "#6e552e", "#2c4548", "#5c3a48"];
-
-export function spineColor(id: string): string {
-  let n = 0;
-  for (const char of id) n = (n + char.charCodeAt(0)) % SPINES.length;
-  return SPINES[n];
-}
-
 export function usd(value: number): string {
   return value.toLocaleString("en-US", { style: "currency", currency: "USD" });
 }

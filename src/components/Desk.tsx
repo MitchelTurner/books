@@ -6,7 +6,7 @@ import { paceOf } from "../lib/goals";
 import type { PublisherMatch } from "../lib/publishers";
 import { countBook, localISODate } from "../lib/text";
 import { GENRES, genreLabel, type Book, type GenreId } from "../lib/types";
-import { spineColor, type View } from "./nav";
+import type { View } from "./nav";
 
 export function Desk({
   book,
@@ -194,7 +194,6 @@ export function Desk({
               key={item.id}
               type="button"
               className="spine"
-              style={{ background: spineColor(item.id) }}
               aria-pressed={item.id === book?.id}
               onClick={() => onSelect(item.id)}
             >
